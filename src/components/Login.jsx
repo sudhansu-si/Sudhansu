@@ -126,6 +126,8 @@ function Login({ onLoginSuccess }) {
                         user.firstName
                     );
 
+                    
+
                     onLoginSuccess({
                         token: demoToken,
                         user
